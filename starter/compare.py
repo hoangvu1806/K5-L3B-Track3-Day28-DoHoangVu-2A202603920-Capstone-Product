@@ -56,13 +56,14 @@ def compare_runs(before: dict, after: dict, sha_before: str, sha_after: str, fro
     p_val = mcnemar_exact_p(paired["fixed"], paired["broken"])
     common = sorted(set(b_map) & set(a_map))
     regressed = [c for c in common if b_map[c] and not a_map[c]]
-    fixed_cases = [c for c in common if not b_map[c] and a_map[c]]
+    b_cost = before.get("cost_per_solved_vnd", 0.0)
+    a_cost = after.get("cost_per_solved_vnd", 0.0)
+    delta_cost = round(a_cost - b_cost, 4) if (b_cost != float("inf") and a_cost != float("inf")) else None
     return {
         "same_manifest": same_manifest(sha_before, sha_after, frozen_sha),
         "paired": paired,
         "mcnemar_p": round(p_val, 6),
         "delta_pass_hat_k": round(after["pass_hat_k"] - before["pass_hat_k"], 4),
-        "delta_pass_at_1": round(after["pass_at_1"] - before["pass_at_1"], 4),
-        "fixed_cases": fixed_cases,
+        "delta_cost_per_solved_vnd": delta_cost,
         "regressed_cases": regressed,
     }
