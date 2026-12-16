@@ -1,11 +1,11 @@
 # Thành viên và phân công · Day 28 Track 3
 
-- Tên nhóm:
-- Mã nhóm (ghi giống hệt trong `TEAM.txt`):
+- Tên nhóm: Đỗ Hoàng Vũ (Cá nhân)
+- Mã nhóm (ghi giống hệt trong `TEAM.txt`): DOHOANGVU_2A202603920
 
 | Họ và tên | MSHV | Vai | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| Đỗ Hoàng Vũ | 2202603920 | P1–P5 | Toàn bộ CP0–CP6 (làm cá nhân theo chỉ đạo lab coach; MSHV gốc 2A202603920, chỉ ghi chữ số để tương thích `submit-check` và `slice`) |
 
 | Mã | Vai | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
