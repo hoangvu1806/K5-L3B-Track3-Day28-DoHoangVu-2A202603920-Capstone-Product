@@ -1,0 +1,35 @@
+{
+  "pre_st2_table": {
+    "CHECKER": 0,
+    "SENSE": 0,
+    "CONTRACT": 0,
+    "KNOW": 0,
+    "DECIDE": 2,
+    "ACT": 0
+  },
+  "post_st2_table": {
+    "CHECKER": 0,
+    "SENSE": 0,
+    "CONTRACT": 0,
+    "KNOW": 0,
+    "DECIDE": 0,
+    "ACT": 0
+  },
+  "pre_st2_pass_hat_k": 0.95,
+  "post_st2_pass_hat_k": 1.0,
+  "pre_st2_cost_per_solved_vnd": 5.9751,
+  "post_st2_cost_per_solved_vnd": 5.8755,
+  "compare_pre_vs_post_st2": {
+    "same_manifest": true,
+    "paired": {
+      "both_pass": 38,
+      "both_fail": 0,
+      "fixed": 2,
+      "broken": 0
+    },
+    "mcnemar_p": 0.5,
+    "delta_pass_hat_k": 0.05,
+    "delta_cost_per_solved_vnd": -0.0996,
+    "regressed_cases": []
+  }
+}
