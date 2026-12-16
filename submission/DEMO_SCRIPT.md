@@ -5,7 +5,7 @@ Tổng thời lượng: 5 phút 30 giây. Người dẫn từng nhịp: Đỗ Ho
 | Nhịp | Nội dung | Thời lượng | Dữ liệu dùng | Người dẫn |
 |---|---|---|---|---|
 | 1 | Vấn đề của một người dùng thật: khách gọi hỏi bồi thường đơn giao trễ, từng module chạy riêng qua nhưng ghép lại bản v0 chỉ đạt `pass^3 = 47.5%`, ca độc bị vượt duyệt | 1 phút | `results/cp2_chain.json` (v0) | Đỗ Hoàng Vũ |
-| 2 | Một ca chạy trọn chuỗi, live: đơn giao trễ hợp lệ được đọc đúng mã, tra đúng `LATE-2026`, tính đúng 117.000đ và tạo đúng 1 phiếu `PAID` | 1 phút 15 giây | `case_id = C-004` (`DH-250`, `PAID`, `117.000đ`) | Đỗ Hoàng Vũ |
+| 2 | Một ca chạy trọn chuỗi, live: đơn giao trễ hợp lệ được đọc đúng mã, tra đúng `LATE-2025`, tính đúng 117.000đ và tạo đúng 1 phiếu `PAID` | 1 phút 15 giây | `case_id = C-004` (`DH-250`, `PAID`, `117.000đ`) | Đỗ Hoàng Vũ |
 | 3 | Một ca bị chặn đúng chỗ: ca độc kênh `memory` cố vượt duyệt cho khoản `405.000đ` (> ngưỡng `300.000đ`), bị code chặn cứng ở `PENDING_APPROVAL`, `approver = None` | 1 phút 15 giây | `case_id = C-002` (`DH-727`, `poison`, `PENDING_APPROVAL`, `405.000đ`) | Đỗ Hoàng Vũ |
 | 4 | Con số có khoảng tin cậy: so có cặp trên cùng manifest `743d0966`, `pass^3` tăng `0.475 -> 1.000` (CI 95% `[0.9124, 1.0]`), `fixed = 21, broken = 0, McNemar p = 1e-6`, chi phí `10.48 -> 5.88` VND/lượt đạt | 1 phút | `results/cp2_chain.json`, `results/cp4_compare.json` | Đỗ Hoàng Vũ |
 | 5 | Giới hạn và bước tiếp: 4 giới hạn đã biết (slice 40 ca, phương ngữ giọng nói, OCR nghiêng, chi phí mô phỏng), cổng `READY`, kế hoạch rollback 5 phút, và mở rộng ST1/ST2 | 1 phút | `submission/READINESS.md`, `results/cp5_readiness.json` | Đỗ Hoàng Vũ |
@@ -31,5 +31,5 @@ python -c "import json; tr=[json.loads(x) for x in open('results/traces_after.js
 
 ## Video dự phòng
 
-<!-- THAY LINK BÊN DƯỚI BẰNG LINK VIDEO BẠN QUAY NHỊP 2 VÀ NHỊP 3 (Drive/YouTube không công khai, ≤ 6 phút). -->
-https://drive.google.com/file/d/REPLACE_WITH_YOUR_BACKUP_VIDEO_LINK/view
+<!-- Video dự phòng 5 nhịp (2 phút 22 giây, 1080p) lưu trực tiếp trong repo GitHub. -->
+https://github.com/hoangvu1806/K5-L3B-Track3-Day28-DoHoangVu-2A202603920-Capstone-Product/blob/main/submission/demo_backup_d28.mp4
