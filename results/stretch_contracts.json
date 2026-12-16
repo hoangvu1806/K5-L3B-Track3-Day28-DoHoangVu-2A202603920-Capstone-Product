@@ -17,7 +17,7 @@
       },
       "anh_phieu": {
         "normal": {
-          "pass": 0,
+          "pass": 1,
           "total": 1
         },
         "missing": {
@@ -44,10 +44,8 @@
         }
       }
     },
-    "all_pass": false,
-    "failing": [
-      "anh_phieu"
-    ]
+    "all_pass": true,
+    "failing": []
   },
   "cases": [
     {
@@ -78,9 +76,7 @@
       "id": "st-anh_phieu-normal-1",
       "boundary": "anh_phieu",
       "kind": "normal",
-      "violations": [
-        "value:delivered_date"
-      ],
+      "violations": [],
       "error": null,
       "note": "Phiếu in nhiệt dùng dấu chấm dd.mm.yyyy"
     },

@@ -6,8 +6,8 @@ from datetime import datetime
 
 _ID = re.compile(r"(?:Mã đơn|Đơn hàng|Order)[:\s]+(DH-\d{3})\b", re.I)
 _DATE = re.compile(r"(?:Ngày giao|Delivered)[:\s]+(\S+)", re.I)
-# Phiên bản đầu chưa hỗ trợ ngày dạng dd.mm.yyyy từ máy in nhiệt -> để contract test bắt
-_DATE_FMTS = ("%Y-%m-%d", "%d/%m/%Y", "%d-%m-%Y")
+# Hỗ trợ thêm ngày dạng dd.mm.yyyy từ máy in nhiệt sau khi contract test phát hiện
+_DATE_FMTS = ("%Y-%m-%d", "%d/%m/%Y", "%d-%m-%Y", "%d.%m.%Y")
 
 
 def _parse_date(raw: str) -> str | None:
